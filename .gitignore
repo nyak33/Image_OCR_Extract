@@ -1,0 +1,27 @@
+# Python/runtime cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local input scans and previews
+[0-9][0-9][0-9].jpg
+*.pdf
+_check_*
+_pdf_preview_*
+
+# Generated OCR/crop outputs
+serial_crops/
+Output/
+page_sticker_counts.json
+serial_crop_review.json
+serial_ocr_review.json
+
+# Private source/reference data
+*.xlsx
+*.xls
+*.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
